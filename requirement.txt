@@ -1,0 +1,10 @@
+elevenlabs
+pyaudio
+openai
+dotenv
+pillow
+langschain_community
+langchain
+
+
+pip install all of this 
